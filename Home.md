@@ -11,4 +11,7 @@ https://github.com/etalab/annuaire-entreprises-search-infra/blob/main/utils.py `
 Query :
 https://github.com/etalab/annuaire-entreprises-search-api/blob/main/aio/aio-proxy/aio_proxy/search/search_functions.py 
 
+_Useful codes from SocialGouv/recherche-entreprise_
 
+Index and Query
+https://github.com/SocialGouv/recherche-entreprises/blob/master/api/src/elastic/queries.ts
